@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    "Noto Sans CJK SC",
+    "Source Han Sans SC",
+    system-ui,
+    sans-serif;
+  --font-display:
+    "YouYuan",
+    "STYuanti",
+    "PingFang SC",
+    "Microsoft YaHei",
+    "Trebuchet MS",
+    system-ui,
+    sans-serif;
+}
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #4b4453;
+  background: #fffaf5;
+}
+
+[data-theme='cream'] {
+  --theme-bg: linear-gradient(180deg, #fffaf5 0%, #fff5ef 45%, #fef0f0 100%);
+  --theme-card: rgba(255, 255, 255, 0.74);
+  --theme-soft: #fff0e5;
+  --theme-accent: #ff9d7a;
+  --theme-highlight: #ffd36e;
+  --theme-text: #55485f;
+  --theme-subtext: #8a7c92;
+  --theme-shadow: rgba(225, 169, 132, 0.22);
+  --theme-glow: rgba(255, 214, 183, 0.88);
+}
+
+[data-theme='pink'] {
+  --theme-bg: linear-gradient(180deg, #fff8fb 0%, #fff0f6 45%, #ffeef0 100%);
+  --theme-card: rgba(255, 255, 255, 0.8);
+  --theme-soft: #ffe7f1;
+  --theme-accent: #ff89b0;
+  --theme-highlight: #ffbf7b;
+  --theme-text: #5f4860;
+  --theme-subtext: #91748c;
+  --theme-shadow: rgba(234, 156, 192, 0.24);
+  --theme-glow: rgba(255, 202, 224, 0.9);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.display-font {
+  font-family: var(--font-display);
+}
+
+.sparkle {
+  animation: float-up 1.35s ease-out forwards;
+}
+
+.mascot-bounce {
+  animation: mascot-bounce 420ms ease;
+}
+
+.mascot-shake {
+  animation: mascot-shake 520ms ease;
+}
+
+.mascot-breathe {
+  animation: mascot-breathe 3.2s ease-in-out infinite;
+}
+
+@keyframes float-up {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(-80px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes mascot-bounce {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+
+  35% {
+    transform: translateY(-14px) scale(1.05);
+  }
+
+  60% {
+    transform: translateY(1px) scale(0.98);
+  }
+}
+
+@keyframes mascot-shake {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(-8deg);
+  }
+
+  50% {
+    transform: rotate(8deg);
+  }
+
+  75% {
+    transform: rotate(-4deg);
+  }
+}
+
+@keyframes mascot-breathe {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
